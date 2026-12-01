@@ -1,4 +1,8 @@
 import { useState } from 'react'
+import Careers from './Carrers.jsx'
+import HowWeBuild from './How_we_built.jsx'
+import Insights from './Insights.jsx'
+import Solutions from './Solutions.jsx'
 import './Home.css'
 
 const navigation = [
@@ -147,51 +151,10 @@ function Home() {
         </div>
       </section>
 
-      <section className="content-section approach-section" id="how-we-build">
-        <div className="approach-copy">
-          <p className="eyebrow">How we build</p>
-          <h2>From a clear idea to a better everyday.</h2>
-          <p>
-            We start by understanding the people and challenges behind every project. Then we
-            shape, build, and refine solutions around what matters most.
-          </p>
-        </div>
-        <div className="approach-steps">
-          <div><span>01</span><p>Understand the need</p></div>
-          <div><span>02</span><p>Design with intent</p></div>
-          <div><span>03</span><p>Build for what&apos;s next</p></div>
-        </div>
-      </section>
-
-      <section className="content-section solutions-section" id="solutions">
-        <p className="eyebrow">Solutions</p>
-        <h2>Useful technology. Real-world impact.</h2>
-        <p>
-          We focus on accessible, intelligent applications that help communities and businesses
-          make the most of a connected world.
-        </p>
-        <a className="text-link" href="#contact">Let&apos;s explore what&apos;s possible <ArrowIcon /></a>
-      </section>
-
-      <section className="content-section insights-section" id="insights">
-        <div>
-          <p className="eyebrow">Insights</p>
-          <h2>Ideas for a more connected future.</h2>
-        </div>
-        <p>
-          Technology keeps changing. Our focus stays on how it can make services more helpful,
-          businesses more resilient, and everyday life a little simpler.
-        </p>
-      </section>
-
-      <section className="careers-section" id="careers">
-        <div>
-          <p className="eyebrow">Careers</p>
-          <h2>Build what comes next with us.</h2>
-          <p>Bring your curiosity and help create technology that makes a difference.</p>
-        </div>
-        <a className="button button-outline" href="#contact">Start a conversation <ArrowIcon /></a>
-      </section>
+      <HowWeBuild />
+      <Solutions />
+      <Insights />
+      <Careers />
 
       <footer className="contact-section" id="contact">
         <a className="brand footer-brand" href="#home" aria-label="S3 Datacom Solutions home">
